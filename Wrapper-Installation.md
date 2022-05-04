@@ -1,4 +1,4 @@
-Here are the installation instructions for the Web API part :
+Here are the installation instructions for the Wrapper part :
 
 1 • Clone the `wrapper` branch of this git  
 2 • Copy the `wrapper.js` file to your project  
